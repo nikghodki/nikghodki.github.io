@@ -1,0 +1,4 @@
+{
+  "_comment": "One entry per talk. status: past | upcoming | cfp. Fields: title, venue, city, date, abstract, status, link. While 'talks' is empty the page shows placeholders.",
+  "talks": []
+}

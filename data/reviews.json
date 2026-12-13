@@ -1,0 +1,5 @@
+{
+  "_comment": "reviews: {venue, year, count, topics[]}. reading: {title, venue, note, link}. While both are empty the page shows placeholders.",
+  "reviews": [],
+  "reading": []
+}
